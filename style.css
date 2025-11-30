@@ -1,0 +1,93 @@
+body {
+  background-image: url(Screenshot\ 2025-11-29\ 092523.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.21);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+h1,
+h2 {
+  color: #5f0a1b;
+  background-color: #958888;
+}
+
+.sub {
+  color: #3c3030;
+  font-size: 14px;
+  margin-bottom: 20px;
+    background-color: #a09393;
+}
+
+label {
+  font-size: 14px;
+  margin-top: 10px;
+  display: block;
+  color: #331e1e;
+  background-color: #a0939384;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c9e6d0;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+.organs label {
+  display: inline-block;
+  margin-right: 10px;
+  margin-top: 5px;
+}
+
+.btn {
+  margin-top: 18px;
+  padding: 12px;
+  width: 100%;
+  background: #540c0e;
+  color: white;
+  font-size: 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #815b1d;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+th {
+  background: #4b0a11;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 8px;
+  border-bottom: 1px solid #b57e7e;
+}
+
+#search {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border-radius: 6px;
+  border: 1px solid #e6c9cd;
+}
